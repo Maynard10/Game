@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.160.0"
+  },
+  "name": "bao-cat-4x4",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
